@@ -1,6 +1,3 @@
-## Installation
-You can install this package by copying the files in this repository to the working directory of your project to use it only within that project, or you can install using `pip` to install globally: `pip install ttk-themes`.
-
 ## Usage
 Using this project is very simple. You can import the main file with the following import statement:
 ```python
