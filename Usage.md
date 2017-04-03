@@ -1,7 +1,7 @@
 ## Usage
 Using this project is very simple. You can import the main file with the following import statement:
 ```python
-from ttk-themes import themed_tk as tk   # Also imports the normal tk definitions, such as Button, Label, etc.
+from ttkthemes import themed_tk as tk   # Also imports the normal tk definitions, such as Button, Label, etc.
 import ttk                          # Imports the themed extensions for Tkinter
 ```
 Once you have imported ttk-themes, you can create a `Tk` object from the wrapper named `ThemedTk`:
@@ -18,7 +18,7 @@ button2 = ttk.Button(window, text="Example2")  # Themed
 
 ## Example
 ```python
-from ttk-themes import themed_tk as tk
+from ttkthemes import themed_tk as tk
 import ttk
 
 window = tk.ThemedTk()
