@@ -8,14 +8,16 @@ On this page you can find out more about each theme.
   be `http://www.fewt.com`, but you will only be able to view this site using the
   Internet archive's Wayback machine. It appears the theme is related to the Ubuntu-based
   Linux distribution [Fuduntu](https://en.wikipedia.org/wiki/Fuduntu).
-
   
+  ![aquativo](http://imgur.com/Myg7oJUl.jpg)
   
 - arc
   
   The newest theme of the bunch. Being created by Sergei Golovan in 2015 this theme
   requires Tk 8.6.0 in order to load. This is because the theme uses PNG images with
   transparency, making for a blue-tinted modern look and feel.
+  
+  ![Arc](http://imgur.com/QagwzCxl.jpg)
   
 - elegance
   
@@ -25,11 +27,15 @@ On this page you can find out more about each theme.
   [here](https://www.gnome-look.org/content/show.php/Blue+Elegance+Light?content=164806), but
   no author is listed.
   
+  ![elegance](http://imgur.com/ykQubc9l.jpg)
+  
 - blue
   
   A theme that does live up to its name. This theme will burn your eyes out being so bright.
   Everything is blue, though in some widgets there is a nice color gradient. This theme was
   also created by Pat Thoyts in 2004.
+  
+  ![blue](http://imgur.com/nYlGUPhl.jpg)
   
 - clearlooks
   
@@ -38,6 +44,8 @@ On this page you can find out more about each theme.
   sleek and modern, and wouldn't be a bad choice. Just as with all themes though, the corners
   are rounded.
   
+  ![clearlooks](http://imgur.com/wV99GPml.jpg)
+  
 - keramik and keramik_alt
   
   These two themes use a single file `keramik.tcl` and the differences between them are fairly
@@ -45,10 +53,14 @@ On this page you can find out more about each theme.
   They are futuristic, but in a bit of a wrong way. Keramic_alt uses a different color scrollbar
   element, namely silver instead of dark blue.
   
+  ![keramik](http://imgur.com/Gbt3avyl.jpg)
+  
 - kroc
   
   This orange theme by David Zolli is busy on the eyes and has a wood-like grain in the Button
   widgets. Not a recommended choice for modern UI development.
+  
+  ![kroc](http://imgur.com/c02Rwlql.jpg)
   
 - plastik
   
@@ -57,15 +69,27 @@ On this page you can find out more about each theme.
   commenting out line 193 of the `plastik.tcl` file. The theme changes only slightly because
   of this change, but native performance is restored.
   
+  ![plastik](http://imgur.com/TDFrcOFl.jpg)
+  
 - radiance
   
   A theme that was developed by the Tcl/Tk developers team. This theme, as the name suggests,
   boasts the native look of Ubuntu's radiance theme, making for a good choice  when targeting
   this platform. Large Progressbar widgets (namely in height) may look a bit mutated, so try
   sticking to the normal Progressbar height.
+  
+  ![radiance](http://imgur.com/Rn9xe9Dl.jpg)
 
 - winxpblue  
   
   A theme that tries to imitate the Windows XP look and feel created by Pat Thoyts in 2004. Not
   recommended, even for Windows XP applications.
   
+  ![winxpblue](http://imgur.com/if8OPLIl.jpg)
+  
+- black
+  
+  A theme with only black colors, only the background of the `Frame` widget is still its original color. Created by
+  Mats Bengsston, and released under the BSD 2-clause-like Tcl license, as found [here](https://github.com/tcltk/bwidget/blob/master/demo/themes/black/black.tcl).
+
+  ![black](http://imgur.com/y0YbYIMl.jpg)
