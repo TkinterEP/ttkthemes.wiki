@@ -90,6 +90,6 @@ On this page you can find out more about each theme.
 - black
   
   A theme with only black colors, only the background of the `Frame` widget is still its original color. Created by
-  Mats Bengsston, and released under the BSD 2-clause-like Tcl license, as found [here](https://github.com/tcltk/bwidget/blob/master/demo/themes/black/black.tcl).
+  Mats Bengtsson, and released under the BSD 2-clause-like Tcl license, as found [here](https://github.com/tcltk/bwidget/blob/master/demo/themes/black/black.tcl).
 
   ![black](http://imgur.com/y0YbYIMl.jpg)
