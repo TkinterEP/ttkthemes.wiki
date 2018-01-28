@@ -51,9 +51,13 @@ As you might be able to deduce from the function definition, various parameters 
 
 ## Examples
 Some examples of what you can create using this function:
+
 ![modified_radiance](https://user-images.githubusercontent.com/15170036/35413951-5422cd4a-0221-11e8-96c5-a21154ed2b31.png)
+
 A modified radiance theme. The hue is changed so all originally orange features are a bright green.
+
 ![modified_arc](https://user-images.githubusercontent.com/15170036/35414048-a2af1ff4-0221-11e8-9462-e9733f91fb34.png)
+
 A modified arc theme. The hue is changed as well as the brightness, though the latter only very slightly.
 
 ## Notes
