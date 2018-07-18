@@ -10,7 +10,6 @@ pixmap_themes = [
     "blue",
     "clearlooks",
     "elegance",
-    "equilux",
     "kroc",
     "plastik",
     "radiance",
@@ -19,6 +18,8 @@ pixmap_themes = [
 ```
 
 It is recommended to choose a theme with noticeable colors for the best results. Personally, I would recommend modifying `arc` or `radiance` the most. They have proven to be quite suitable for this purpose. In order to use `blue`, I recommend also modifying the `background` colors of all widgets you plan to use, as the background colors are not changed during the operations.
+
+Note that while being a pixmap theme, `equilux` is not included because using dynamic themeing with that theme results in severe conversion artifacts.
 
 ## Modifying a theme
 In order to load an advanced theme, the following function is provided within any `ThemedWidget`:
