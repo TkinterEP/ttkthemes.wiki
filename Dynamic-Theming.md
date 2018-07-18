@@ -1,5 +1,7 @@
 With the release of version `2.0.0`, dynamic theming was introduced. Dynamic theming can help you give a unique look to your application based on the themes that are already provided within `ttkthemes`.
 
+PNG-based theme support is required to apply a dynamic theme. Check [GIF or PNG](https://github.com/RedFantom/ttkthemes/wiki/GIF-or-PNG) for more information on whether your installation can support PNG-based themes.
+
 ## Choosing a theme
 In order to use dynamic theming, you must first choose a theme to base your new theme on. The supported themes for dynamic themes are all pixmap themes that use files (and not a packed archive with files) directly to load pixmaps. An up-to-date `list` of supported pixmap themes may be found in the `pixmap_themes` class attribute of any `ThemedWidget` instance (such as `ThemedTk` or `ThemedStyle`). At the time of writing, the following list is available:
 ```python
@@ -8,6 +10,7 @@ pixmap_themes = [
     "blue",
     "clearlooks",
     "elegance",
+    "equilux",
     "kroc",
     "plastik",
     "radiance",
